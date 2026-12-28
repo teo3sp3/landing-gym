@@ -26,7 +26,6 @@ const sedesData = {
     norte: {
     title: "Sede Norte · Sector de referencia",
     desc: "Racks olímpicos, plataformas de levantamiento y sauna seco.",
-    mapQuery: "https://www.google.com/maps/search/?api=1&query=Gimnasio+Bogota+Norte",
     lv: "5:00 a. m. – 10:30 p. m.",
     sab: "6:30 a. m. – 6:00 p. m.",
     dom: "8:00 a. m. – 2:00 p. m.",
@@ -36,7 +35,6 @@ const sedesData = {
 sur: {
     title: "Sede Sur · Zona de referencia",
     desc: "Mancuernas hasta 60 kg, pista de trineo y área de movilidad.",
-    mapQuery: "https://www.google.com/maps/search/?api=1&query=Gimnasio+Soacha+Centro",
     lv: "5:30 a. m. – 10:00 p. m.",
     sab: "7:00 a. m. – 5:00 p. m.",
     dom: "8:00 a. m. – 1:30 p. m.",
@@ -47,7 +45,6 @@ sur: {
 
 const sedeTabs = document.querySelectorAll(".sede-tab");
 const sedeInfo = document.getElementById("sedeInfo");
-const sedeMapLink = document.getElementById("sedeMapLink");
 
 sedeTabs.forEach((tab) => {
     tab.addEventListener("click", () => {
@@ -57,7 +54,6 @@ sedeTabs.forEach((tab) => {
     const data = sedesData[tab.dataset.sede];
     sedeInfo.querySelector("h3").textContent = data.title;
     sedeInfo.querySelector("p").textContent = data.desc;
-    sedeMapLink.href = data.mapQuery;
 
     document.getElementById("t-lv").textContent = data.lv;
     document.getElementById("t-sab").textContent = data.sab;
