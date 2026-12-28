@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KRONOS GYM — Demo de portafolio</title>
+    <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<header class="topbar">
+    <div class="container topbar-inner">
+    <a class="logo" href="#inicio">KRONOS<span>//</span>GYM</a>
+    <nav class="menu" aria-label="Navegación principal">
+        <a class="hide-mobile" href="#planes">Membresías</a>
+        <a href="#horarios">Sedes</a>
+        <button type="button" class="btn btn-accent btn-sm" data-open-modal="Pase de prueba">Reservar pase</button>
+    </nav>
+    </div>
+</header>
+
+<main id="inicio">
+    <section class="hero">
+    <div class="container hero-center">
+        <p class="kicker">Demo de portafolio · Mi Agencia Web</p>
+        <h1>FUERZA REAL.<br />CERO DISTRACCIONES.</h1>
+        <p class="hero-sub">
+        Entrenamiento de pesas, halterofilia y acondicionamiento metabólico
+        en espacios diseñados para rendir de verdad.
+        </p>
+        <div class="hero-btns">
+        <a class="btn btn-accent" href="#planes">Explorar planes</a>
+        <button type="button" class="btn btn-outline" data-open-modal="Clase abierta de prueba">Agendar visita</button>
+        </div>
+    </div>
+
+    <div class="container stats-strip" aria-label="Datos clave del gimnasio">
+        <div class="stat-item">
+        <strong>17.5 h/día</strong>
+        <span>Jornada entre semana</span>
+        </div>
+        <div class="stat-item">
+        <strong>+1.200 m²</strong>
+        <span>Zona de peso libre</span>
+        </div>
+        <div class="stat-item">
+        <strong>100%</strong>
+        <span>Coaches certificados</span>
+        </div>
+    </div>
+    </section>
+
+    <section id="planes" class="section">
+    <div class="container">
+        <div class="section-header plans-head">
+        <div>
+            <span class="kicker">Tarifas transparentes</span>
+            <h2>Membresías sin cláusulas ocultas</h2>
+        </div>
+
+        <div class="billing-toggle" role="group" aria-label="Frecuencia de pago">
+            <button type="button" class="toggle-btn is-active" data-billing="mensual">Mensual</button>
+            <button type="button" class="toggle-btn" data-billing="trimestral">
+            Trimestral <span>-15%</span>
+            </button>
+        </div>
+        </div>
+
+        <div class="plan-rows">
+        <article class="plan-row">
+            <div class="plan-title">
+            <span class="plan-num">01</span>
+            <div>
+                <h3>Acceso Libre</h3>
+                <p>Sala de musculación, cardio y zona funcional en una sede.</p>
+                <ul class="plan-perks">
+                <li>Sin permanencia</li>
+                <li>Locker diario</li>
+                <li>Acceso app de rutinas</li>
+                </ul>
+            </div>
+            </div>
+            <div class="plan-price" data-monthly="110000">$110.000 <span>COP / mes</span></div>
+            <button type="button" class="btn btn-outline btn-plan" data-open-modal="Acceso Libre">Elegir plan</button>
+        </article>
+
+        <article class="plan-row is-featured">
+            <div class="plan-title">
+            <span class="plan-num">02</span>
+            <div>
+                <h3>Full Rendimiento <em class="pill">Recomendado</em></h3>
+                <p>Acceso multi-sede, clases dirigidas ilimitadas y valoración física.</p>
+                <ul class="plan-perks">
+                <li>Todas las sedes</li>
+                <li>Clases grupales</li>
+                <li>Control corporal mensual</li>
+                </ul>
+            </div>
+            </div>
+            <div class="plan-price" data-monthly="160000">$160.000 <span>COP / mes</span></div>
+            <button type="button" class="btn btn-accent btn-plan" data-open-modal="Full Rendimiento">Elegir plan</button>
+        </article>
+
+        <article class="plan-row">
+            <div class="plan-title">
+            <span class="plan-num">03</span>
+            <div>
+                <h3>Élite + Coach</h3>
+                <p>Todo lo de Full Rendimiento + rutina personalizada y control quincenal.</p>
+                <ul class="plan-perks">
+                <li>Coach 1 a 1</li>
+                <li>2 pases invitado/mes</li>
+                <li>Zona de recuperación</li>
+                </ul>
+            </div>
+            </div>
+            <div class="plan-price" data-monthly="235000">$235.000 <span>COP / mes</span></div>
+            <button type="button" class="btn btn-outline btn-plan" data-open-modal="Élite + Coach">Elegir plan</button>
+        </article>
+        </div>
+    </div>
+    </section>
+
+    <section id="horarios" class="section section-dark">
+    <div class="container split-schedule">
+        <div class="schedule-intro">
+        <span class="kicker">Operación</span>
+        <h2>Horarios y sedes</h2>
+        <p>Selecciona una sede para ver su equipamiento y turnos disponibles.</p>
+
+        <div class="sede-tabs" role="tablist">
+            <button type="button" class="sede-tab is-active" data-sede="norte">Sede Norte</button>
+            <button type="button" class="sede-tab" data-sede="sur">Sede Sur</button>
+        </div>
+
+        <div class="sede-detail-box" id="sedeInfo">
+            <h3>Sede Norte · Sector de referencia</h3>
+            <p>Racks olímpicos, plataformas de levantamiento y sauna seco.</p>
+            <a
+            class="map-link"
+            id="sedeMapLink"
+            href="https://www.google.com/maps/search/?api=1&query=Gimnasio+Bogota+Norte"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Buscar zona en Google Maps ↗</a>
+        </div>
+        </div>
+
+        <div class="timetable" id="timetable" role="region" aria-label="Tabla de horarios">
+        <div class="time-row">
+            <span>Lunes a Viernes</span>
+            <strong id="t-lv">5:00 a. m. – 10:30 p. m.</strong>
+        </div>
+        <div class="time-row">
+            <span>Sábados</span>
+            <strong id="t-sab">6:30 a. m. – 6:00 p. m.</strong>
+        </div>
+        <div class="time-row">
+            <span>Domingos y Festivos</span>
+            <strong id="t-dom">8:00 a. m. – 2:00 p. m.</strong>
+        </div>
+        <div class="time-row highlight-row">
+            <span>Clase abierta de prueba</span>
+            <strong id="t-clase">Sábados · 10:00 a. m.</strong>
+        </div>
+        </div>
+    </div>
+    </section>
+</main>
+
+<footer id="footer" class="footer">
+    <div class="container footer-inner">
+    <div>
+        <strong class="logo">KRONOS<span>//</span>GYM</strong>
+        <p>Demo ficticia para portafolio de Mi Agencia Web · Datos de referencia, sin backend.</p>
+    </div>
+    <div class="footer-links">
+        <a href="mailto:hola@miagenciaweb.demo">hola@miagenciaweb.demo</a>
+        <a href="#inicio">Volver arriba ↑</a>
+    </div>
+    </div>
+</footer>
+
+<dialog class="modal" id="bookingModal">
+    <form class="modal-box" id="bookingForm" method="dialog" novalidate autocomplete="off">
+    <div class="modal-head">
+        <div>
+        <span class="kicker">Simulador de reserva</span>
+        <h3 id="modalTitle">Reservar pase</h3>
+        </div>
+        <button type="button" class="close-btn" id="closeModal" aria-label="Cerrar">✕</button>
+    </div>
+
+    <p class="demo-notice">
+        Aviso de demo: este formulario no envía ni guarda datos en servidores, bases de datos ni almacenamiento local.
+    </p>
+
+    <label class="field">
+        <span>Plan o pase seleccionado</span>
+        <input type="text" id="selectedPlan" name="plan" readonly />
+    </label>
+
+    <label class="field">
+        <span>Tu nombre</span>
+        <input type="text" id="userName" name="nombre" placeholder="Ej. Mateo Rojas" autocomplete="off" />
+        <small class="field-error" id="nameError" aria-live="polite"></small>
+    </label>
+
+    <label class="field">
+        <span>WhatsApp o correo</span>
+        <input type="text" id="userContact" name="contacto" placeholder="Ej. 300 123 4567 o correo@ejemplo.com" autocomplete="off" />
+        <small class="field-error" id="contactError" aria-live="polite"></small>
+    </label>
+
+    <button type="submit" class="btn btn-accent full-btn">Simular solicitud</button>
+    <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+    </form>
+</dialog>
+
+<script src="./javascript.js"></script>
+</body>
+</html>
